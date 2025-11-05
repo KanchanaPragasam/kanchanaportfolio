@@ -1,32 +1,9 @@
-.hero {
-  height: 100vh;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  text-align: center;
-  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
-  color: #fff;
-
-  .name {
-    color: #00ffd5;
-  }
-
-  .tagline {
-    font-size: 1.3rem;
-    margin: 1rem 0;
-  }
-
-  button {
-    padding: 0.8rem 2rem;
-    font-size: 1rem;
-    background: #00ffd5;
-    color: #0f2027;
-    border: none;
-    border-radius: 5px;
-    cursor: pointer;
-    transition: 0.3s;
-    &:hover {
-      background: #00e0c1;
-    }
+.hero { 
+  height: 100vh; display: flex; align-items: center; justify-content: center; text-align: center;
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364); color: #fff;
+  .name { color: #00ffd5; }
+  .tagline { font-size: 1.3rem; margin: 1rem 0; }
+  button { padding: 0.8rem 2rem; font-size: 1rem; background: #00ffd5; color: #0f2027; border: none; border-radius: 5px; cursor: pointer; transition: 0.3s;
+    &:hover { background: #00e0c1; }
   }
 }
