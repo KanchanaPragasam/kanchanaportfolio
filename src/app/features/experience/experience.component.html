@@ -1,0 +1,21 @@
+<section id="experience" class="experience-section py-5">
+  <div class="container">
+    <h2 class="section-title text-center mb-5">
+      My <span>Experience</span>
+    </h2>
+
+    <div class="timeline">
+      <div class="timeline-item" *ngFor="let exp of experiences; let i = index" [ngClass]="{'left': i % 2 === 0, 'right': i % 2 !== 0}">
+        <div class="timeline-content glass p-4">
+          <h5 class="job-title">{{ exp.role }}</h5>
+          <p class="company">{{ exp.company }} | <span class="period">{{ exp.period }}</span></p>
+          <p class="description">{{ exp.description }}</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Floating Orbs -->
+  <div class="orb orb-left"></div>
+  <div class="orb orb-right"></div>
+</section>

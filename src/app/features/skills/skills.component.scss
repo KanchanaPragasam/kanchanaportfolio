@@ -1,0 +1,67 @@
+@use '../../../assets/styles/variables' as *;
+
+.skills-section {
+  position: relative;
+  background: $bg-800;
+  color: $color-text;
+
+  .section-title {
+    font-family: $font-heading;
+    font-size: 2.5rem;
+    color: $color-primary;
+    span {
+      background: $gradient-primary;
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+  }
+
+  .skill-card {
+    border-radius: 1.5rem;
+    box-shadow: $shadow-glow;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    &:hover { transform: translateY(-5px); }
+
+    .skill-icon {
+      font-size: 2rem;
+      color: $color-primary;
+    }
+
+    .skill-name {
+      font-weight: 600;
+      color: $color-text;
+    }
+
+    .progress {
+      height: 8px;
+      border-radius: 4px;
+      background: rgba(255, 255, 255, 0.1);
+      .progress-bar {
+        background: linear-gradient(90deg, $color-primary, $color-secondary);
+        transition: width 1.2s ease;
+      }
+    }
+  }
+
+  .orb {
+    position: absolute;
+    border-radius: 50%;
+    filter: blur(80px);
+    opacity: 0.3;
+    z-index: -1;
+    animation: float 12s ease-in-out infinite alternate;
+
+    &.orb-left { width: 200px; height: 200px; top: -50px; left: -50px; background: $color-secondary; }
+    &.orb-right { width: 250px; height: 250px; bottom: -60px; right: -40px; background: $color-primary; animation-delay: 3s; }
+  }
+
+  @keyframes float {
+    from { transform: translateY(0px); }
+    to { transform: translateY(-30px); }
+  }
+}
+
+@media (max-width: 768px) {
+  .skill-card { padding: 2rem 1.5rem; }
+  .section-title { font-size: 2rem; }
+}

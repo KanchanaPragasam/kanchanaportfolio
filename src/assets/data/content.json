@@ -1,0 +1,17 @@
+{
+  "site": {
+    "brand": "KAN.CHANA()",
+    "year": 2025
+  },
+  "hero": {
+    "name": "Kanchana",
+    "tagline": "Transforming ideas into visually stunning & scalable web experiences.",
+    "titleLines": ["UI-Focused Angular Developer","Performance-Driven Coder","Creative Web Animator"],
+    "intro": "I design and build modern, scalable, and high-performance web apps with intuitive user experience, clean architecture, and delightful micro-interactions.",
+    "cta": {"hireText":"Hire Me","resumeText":"Download CV","resumePath":"assets/Kanchana-Resume.pdf"},
+    "socials":[{"name":"github","url":"https://github.com/yourusername"},{"name":"linkedin","url":"https://linkedin.com/in/yourusername"}]
+  },
+  "projects": [ /* add project entries here */ ],
+  "experience": [ /* timeline entries */ ],
+  "skills": { /* categories and items */ }
+}

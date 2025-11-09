@@ -1,0 +1,34 @@
+@use './variables' as *;
+
+@mixin glass($blur: 14px, $alpha: 0.55) {
+  background: rgba(10, 10, 25, $alpha);
+  backdrop-filter: blur($blur);
+  box-shadow: $shadow-soft;
+}
+
+@mixin container {
+  max-width: $container-max;
+  margin: 0 auto;
+  padding: 0 $gutter;
+}
+
+@mixin flex-center {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+@mixin respond($breakpoint) {
+  @if $breakpoint == sm {
+    @media (max-width: 576px) { @content; }
+  }
+  @else if $breakpoint == md {
+    @media (max-width: 768px) { @content; }
+  }
+  @else if $breakpoint == lg {
+    @media (max-width: 992px) { @content; }
+  }
+  @else if $breakpoint == xl {
+    @media (max-width: 1200px) { @content; }
+  }
+}

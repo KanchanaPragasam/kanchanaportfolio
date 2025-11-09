@@ -1,0 +1,91 @@
+@use '../../../assets/styles/variables' as *;
+
+.projects-section {
+  position: relative;
+  background: $bg-900;
+  color: $color-text;
+
+  .section-title {
+    font-family: $font-heading;
+    font-size: 2.5rem;
+    color: $color-primary;
+    span {
+      background: $gradient-primary;
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+  }
+
+  .project-card {
+    position: relative;
+    border-radius: 1.5rem;
+    overflow: hidden;
+    box-shadow: $shadow-glow;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+
+    &:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 0 25px rgba(0, 212, 255, 0.5);
+    }
+
+    .project-img-wrapper {
+      position: relative;
+      .project-img {
+        width: 100%;
+        border-radius: 1rem;
+        transition: transform 0.3s ease;
+      }
+
+      .overlay {
+        position: absolute;
+        inset: 0;
+        background: rgba(0,0,0,0.65);
+        color: #fff;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+        opacity: 0;
+        transition: opacity 0.3s ease;
+        border-radius: 1rem;
+
+        h5 { font-size: 1.2rem; margin-bottom: 0.5rem; }
+        p { font-size: 0.9rem; margin-bottom: 1rem; }
+
+        a.btn {
+          border-radius: 2rem;
+          padding: 0.4rem 1rem;
+          font-size: 0.8rem;
+          color: #fff;
+          border: 1px solid rgba(255,255,255,0.6);
+        }
+      }
+    }
+
+    &:hover .project-img-wrapper .overlay {
+      opacity: 1;
+    }
+  }
+
+  .orb {
+    position: absolute;
+    border-radius: 50%;
+    filter: blur(80px);
+    opacity: 0.3;
+    z-index: -1;
+    animation: float 12s ease-in-out infinite alternate;
+
+    &.orb-left { width: 180px; height: 180px; top: -40px; left: -40px; background: $color-secondary; }
+    &.orb-right { width: 220px; height: 220px; bottom: -50px; right: -50px; background: $color-primary; animation-delay: 2s; }
+  }
+
+  @keyframes float {
+    from { transform: translateY(0px); }
+    to { transform: translateY(-30px); }
+  }
+}
+
+@media (max-width: 768px) {
+  .section-title { font-size: 2rem; }
+}

@@ -1,0 +1,39 @@
+<section id="skills" class="skills-section py-5">
+  <div class="container">
+    <div class="width">
+
+
+    <h2 class="section-title text-center mb-5">
+      My <span>Skills</span>
+    </h2>
+
+    <div class="row g-4 justify-content-center">
+      <!-- Skill Item -->
+      <div class="col-md-4 col-sm-6" *ngFor="let skill of skills">
+        <div class="skill-card glass text-center p-4">
+          <div class="skill-icon mb-3">
+            <i [class]="skill.icon"></i>
+          </div>
+          <h5 class="skill-name mb-2">{{ skill.name }}</h5>
+          <div class="progress">
+            <div
+              class="progress-bar"
+              role="progressbar"
+              [style.width.%]="skill.level"
+              [attr.aria-valuenow]="skill.level"
+              aria-valuemin="0"
+              aria-valuemax="100"
+            >
+              {{ skill.level }}%
+            </div>
+          </div>
+        </div>
+            </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Floating Orbs -->
+  <div class="orb orb-left"></div>
+  <div class="orb orb-right"></div>
+</section>

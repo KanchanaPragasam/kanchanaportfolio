@@ -1,0 +1,43 @@
+
+
+.header {
+  background: rgba(10, 10, 25, 0.55);
+  backdrop-filter: blur(14px);
+  box-shadow: 0 0 20px rgba(0, 255, 255, 0.1);
+  transition: background 0.3s ease, box-shadow 0.3s ease;
+
+  .navbar {
+    padding: 0.75rem 0;
+
+    .navbar-brand {
+      color: #fff;
+      letter-spacing: 1px;
+      span {
+        color: #00d4ff;
+      }
+    }
+
+    .nav-link {
+      color: rgba(255, 255, 255, 0.85);
+      margin: 0 0.5rem;
+      font-weight: 500;
+      transition: color 0.3s ease;
+      &:hover,
+      &.active {
+        color: #00d4ff;
+      }
+    }
+
+    .btn-primary {
+      background: linear-gradient(90deg, #00d4ff, #8e2de2);
+      border: none;
+      border-radius: 10px;
+      transition: transform 0.2s ease, box-shadow 0.3s ease;
+
+      &:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 0 15px rgba(0, 212, 255, 0.4);
+      }
+    }
+  }
+}

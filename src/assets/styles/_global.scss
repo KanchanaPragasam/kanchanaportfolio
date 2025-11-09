@@ -1,0 +1,47 @@
+// _global.scss
+@use 'variables' as *;
+@use 'typography' as *;
+@use 'mixins' as *;
+
+.container {
+  max-width: $container-max;
+  margin: 0 auto;
+ padding: 0 $gutter;
+
+}
+
+/* Celestial gradient background */
+body::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  background: radial-gradient(circle at 10% 20%, rgba(80,0,120,0.25), transparent 40%),
+              radial-gradient(circle at 90% 80%, rgba(0,150,255,0.15), transparent 40%),
+              $bg-900;
+  z-index: -2;
+}
+
+/* Subtle starfield */
+.stars {
+  position: fixed;
+  inset: 0;
+  background: url('/assets/svg/stars.svg') repeat;
+  opacity: 0.4;
+  animation: stars-move 120s linear infinite;
+  z-index: -3;
+}
+
+@keyframes stars-move {
+  from { background-position: 0 0; }
+  to { background-position: 0 -2000px; }
+}
+
+/* ✨ Glassmorphism Utility */
+.glass {
+  background: $glass;
+  backdrop-filter: blur(12px) saturate(180%);
+  -webkit-backdrop-filter: blur(12px) saturate(180%);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 1.5rem;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.4);
+}

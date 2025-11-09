@@ -1,0 +1,29 @@
+@use './variables' as *;
+
+body {
+  font-family: $font-base;
+  color: $color-text;
+  line-height: 1.6;
+  background: $color-bg-dark;
+  overflow-x: hidden;
+}
+
+h1, h2, h3, h4, h5 {
+  font-family: $font-heading;
+  letter-spacing: 1px;
+  color: #fff;
+}
+
+p {
+  color: $color-muted;
+}
+
+a {
+  color: $color-primary;
+  text-decoration: none;
+  transition: $transition-fast;
+
+  &:hover {
+    color: $color-secondary;
+  }
+}

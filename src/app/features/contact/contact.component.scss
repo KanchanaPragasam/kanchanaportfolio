@@ -1,0 +1,84 @@
+@use '../../../assets/styles/variables' as *;
+
+.contact-section {
+  position: relative;
+  background: $bg-900;
+  color: $color-text;
+  padding: 5rem 0;
+
+  .section-title {
+    font-family: $font-heading;
+    font-size: 2.5rem;
+    color: $color-primary;
+    text-align: center;
+    margin-bottom: 4rem;
+
+    span {
+      background: $gradient-primary;
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+  }
+
+  .contact-form {
+    border-radius: 1.5rem;
+    box-shadow: $shadow-glow;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+
+    &:hover {
+      transform: translateY(-5px);
+    }
+
+    input, textarea {
+      background: rgba(255,255,255,0.05);
+      border: 1px solid rgba(255,255,255,0.15);
+      color: #fff;
+      border-radius: 0.75rem;
+      padding: 0.75rem 1rem;
+      transition: all 0.3s ease;
+
+      &:focus {
+        border-color: $color-primary;
+        outline: none;
+        box-shadow: 0 0 10px $color-primary;
+        background: rgba(255,255,255,0.1);
+      }
+    }
+
+    button.btn-primary {
+      border-radius: 1.5rem;
+      padding: 0.75rem;
+      font-weight: 600;
+      background: linear-gradient(90deg, $color-primary, $color-secondary);
+      border: none;
+      transition: transform 0.2s ease, box-shadow 0.3s ease;
+
+      &:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 0 15px rgba(0, 212, 255, 0.4);
+      }
+    }
+  }
+
+  .orb {
+    position: absolute;
+    border-radius: 50%;
+    filter: blur(80px);
+    opacity: 0.3;
+    z-index: -1;
+    animation: float 12s ease-in-out infinite alternate;
+
+    &.orb-left { width: 180px; height: 180px; top: -50px; left: -40px; background: $color-secondary; }
+    &.orb-right { width: 220px; height: 220px; bottom: -50px; right: -50px; background: $color-primary; animation-delay: 2s; }
+  }
+
+  @keyframes float {
+    from { transform: translateY(0px); }
+    to { transform: translateY(-30px); }
+  }
+}
+
+@media (max-width: 768px) {
+  .section-title { font-size: 2rem; }
+  .contact-form { padding: 2rem; }
+}

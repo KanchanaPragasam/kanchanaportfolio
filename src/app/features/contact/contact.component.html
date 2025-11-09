@@ -1,0 +1,36 @@
+<section id="contact" class="contact-section py-5">
+  <div class="container">
+    <div class="width">
+    <h2 class="section-title text-center mb-5">
+      Get in <span>Touch</span>
+    </h2>
+
+    <div class="row justify-content-center">
+      <div class="col-md-8">
+        <form [formGroup]="contactForm" (ngSubmit)="submitForm()" class="glass p-4 contact-form">
+          <div class="mb-3">
+            <label for="name" class="form-label">Name</label>
+            <input id="name" formControlName="name" type="text" class="form-control" placeholder="Your Name" />
+          </div>
+
+          <div class="mb-3">
+            <label for="email" class="form-label">Email</label>
+            <input id="email" formControlName="email" type="email" class="form-control" placeholder="Your Email" />
+          </div>
+
+          <div class="mb-3">
+            <label for="message" class="form-label">Message</label>
+            <textarea id="message" formControlName="message" class="form-control" placeholder="Your Message"></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary w-100" [disabled]="contactForm.invalid">Send Message</button>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- Floating Orbs -->
+  <div class="orb orb-left"></div>
+  <div class="orb orb-right"></div>
+  </div>
+</section>

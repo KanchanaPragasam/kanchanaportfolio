@@ -1,0 +1,64 @@
+@use '../../../assets/styles/variables' as *;
+
+.footer {
+  position: relative;
+  background: $bg-900;
+  color: $color-text;
+  text-align: center;
+
+  .social-icons {
+    margin-bottom: 1rem;
+    a {
+      margin: 0 0.75rem;
+      font-size: 1.5rem;
+      color: rgba(255,255,255,0.75);
+      transition: color 0.3s ease, transform 0.3s ease;
+
+      &:hover {
+        color: $color-primary;
+        transform: translateY(-3px);
+      }
+    }
+  }
+
+  p {
+    font-size: 0.9rem;
+    color: rgba(255,255,255,0.6);
+  }
+
+  .orb {
+    position: absolute;
+    border-radius: 50%;
+    filter: blur(80px);
+    opacity: 0.3;
+    z-index: -1;
+    animation: float 12s ease-in-out infinite alternate;
+
+    &.orb-left {
+      width: 150px;
+      height: 150px;
+      top: -40px;
+      left: -30px;
+      background: $color-secondary;
+    }
+
+    &.orb-right {
+      width: 180px;
+      height: 180px;
+      bottom: -40px;
+      right: -30px;
+      background: $color-primary;
+      animation-delay: 2s;
+    }
+  }
+
+  @keyframes float {
+    from { transform: translateY(0px); }
+    to { transform: translateY(-20px); }
+  }
+}
+
+@media (max-width: 768px) {
+  .social-icons a { font-size: 1.25rem; margin: 0 0.5rem; }
+  p { font-size: 0.8rem; }
+}
